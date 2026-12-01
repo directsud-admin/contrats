@@ -1103,9 +1103,9 @@ window.PDF_IMAGES = {};
   // Rémunération minimale (SMIC brut) — selon la période du contrat
   // ---------------------------------------------------------------------
   // Pour changer le minimum : modifier les 2 valeurs ci-dessous (à l'heure / au mois).
-  // Au 01/12/2026 : heure 12.51 et mois 1897.39.
+  // Valeurs en vigueur depuis le 01/12/2026 (précédemment : heure 12.31, mois 1867.02).
   const SMIC_TABLE = [
-    { from: '1900-01-01', heure: 12.31, mois: 1867.02 }
+    { from: '1900-01-01', heure: 12.51, mois: 1897.35 }
   ];
   function smicAt(iso){
     const d = iso || new Date().toISOString().slice(0,10);
